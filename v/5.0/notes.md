@@ -29,6 +29,11 @@ Die Datenbank Version wird von Jameica bereitgestellt. Sie ist dort in einer Ver
 
 Die Option einer Migration wird beim Start von JVerein als Message Box angezeigt, falls eine entsprechende Jameica Version installiert ist. Über einen Button lässt sich die Migration starten. Es wird dabei eine neue Datenbank mit neuem Namen erzeugt. Die alte Datenbank bleibt unverändert.
 
+### Datenbank Verschlüsselung
+
+Eine migrierte H2DB Datenbank wird automatisch verschlüsselt. Das Passwort ist nicht mehr standardmäßig "jverein" sondern wird individuell beim anlegen der Datenbank generiert. Das Passwort wird im Über Dialog von JVerein angezeigt.
+
+
 ### Lokale Dokumentspeicherung
 
 Neben der Speicherung von Dokumenten über Jameica Messaging (bisherige Methode) kann in den Einstellungen diese Option abgewählt werden. Dann erfolgt die Speicherung der Dokumente lokal.
@@ -88,6 +93,14 @@ Folgendes wurde geändert:
 * voll_zahlerid und abweichende_zahlerid referenzieren immer die Id eines Mitglieds oder Nicht-Mitglieds. Bei bereits in JVerein vorhandenen Mitgliedern oder Nicht-Mitgliedern ist es eine positive Zahl wie in der Spalte Mitgliedsnummer angezeigt. Soll auf ein Mitglied verwiesen werden welches erst in der Importdatei erzeugt wird, dann werden negative Zahlen verwendet. Diese Id muss beim referenzierten Eintrag in der Spalte "id" eingefügt werden
 * Die Reihenfolge der Einträge in der Importdatei ist egal
 
+### Splitbuchungen
+
+Beim öffnen einer Splitbuchung wir nur noch bei der Hauptbuchung oder Gegenbuchung der Splitbuchung Dialog geöffnet. Bei den Spliteinträgen wird der reguläre Buchung Dialog geöffnet. So können Änderungen direkt vorgenommen werden. Beim Speichern wird auf Konsistenz der Splitbuchung geprüft. So kann z.B. nicht der Betrag geändert werden, weil dann die Summe der Beträge der Spliteinträge nicht mehr mit der Hauptbuchung übereinstimmen würde.
+
+Über einen neuen Button "Splitbuchung anzeigen" kann aus der Anzeige einer Splitbuchung in den Dialog der Splitbuchung gesprungen werden.
+
+Einer Hauptbuchung und Gegenbuchung lassen sich keine Belege zuordnen. Dies ist nur bei den Spliteinträgen möglich. Wird eine Buchung mit zugeordneten Belegen gesplittet, werden die Belege automatisch auf die Spliteinträge überführt. Beim auflösen eine Splitbuchung werden die Belege der Spliteinträge auf die resultierende Buchung übertragen.
+
 ## Sonstiges
 
 * Bei Rechnungsformularen sind in den Variablen jetzt auch die Attribute des Zahlers verfügbar
@@ -99,5 +112,10 @@ Folgendes wurde geändert:
 * Bei den Listenanzeigen wurden neue Spalten optional hinzugefügt, wenn das entsprechende Objekt diese Attribute hatte, aber bisher nicht als Spalte angeboten wurden
 * Die MandatId wird auf gültige Zeichen überprüft (es können nur gültige Zeichen eingegeben werden)
 * Überweisungen werden jetzt als bankseitige Sammelüberweisung mit Ausführungsdatum übergeben
-* Eine Rechnung kann über einen neuen Button direkt angezeigt werden
+* Der Betrag von Zusatzbeträgen lässt sich über das Kontextmenü ändern
+* Im Filterbereich des Abrechnungslauf sind weitere Filter Optionen verfügbar
+* In Rechnungen wird auch das Fälligkeitsdatum gespeichert und ist als Variable verfügbar
+* Die Icons im Menü der Buchung wurden angepasst
+* Lesefelder können als Spalten in der Mitgliederliste angezeigt werden
+* Der Sollbuchung Neu Dialog erlaubt die Auswahl ob der abweichende Zahler als Zahler eingetragen werden soll ob ob es das Mitglied selbst sein soll
 

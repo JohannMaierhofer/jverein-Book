@@ -79,7 +79,9 @@ Handelt es sich bei der Buchung um eine Sachspende so sind die entsprechenden An
 
 Falls Dokumentspeicherung aktiviert ist, wird eine Liste angezeigt mit der sich Belege zuordnen lassen. Allgemeines zur Dokumentspeicherung siehe [Dokumente](../../../../sonstiges/dokumente.md).
 
-Über den Button "Neuer Buchungsreport" kann ein Report mit den Daten der Buchung erstellt werden. Falls Dokumentenspeicherung aktiv ist, kann der Reports direkt als Beleg generiert werden. In diesem Fall kann auch die Belegnummer in den Report aufgenommen werden.
+Über den Button "Neuer Buchungsreport" kann ein Report mit den Daten der Buchung erstellt werden. Falls Dokumentenspeicherung aktiv ist, kann der Report direkt als Beleg generiert werden. In diesem Fall kann auch die Belegnummer in den Report aufgenommen werden.
+
+Wird eine bestehende Splitbuchung geöffnet kann über den Button "Splitbuchung anzeigen" der Splitbuchung Dialog geöffnet werden.
 
 ## Buchungsreport
 

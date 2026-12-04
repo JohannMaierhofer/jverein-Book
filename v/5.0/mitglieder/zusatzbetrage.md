@@ -74,6 +74,7 @@ Das Kontextmenü bietet folgende Optionen:
 * Bearbeiten: Der ausgewählte Eintrag wird zum Bearbeiten geöffnet
 * Vorheriges Fälligkeitsdatum: Das Fälligkeitsdatum um ein Intervall zurücksetzen, dadurch wird der Zusatzbetrag ein weiteres mal abgerechnet. (nur bei Zusatzbeträgen mit Wiederholung)
 * Nächstes Fälligkeitsdatum: Das Fälligkeitsdatum um ein Intervall in die Zukunft verschieben. Dadurch wird die Abrechnung einmal ausgesetzt. (nur bei Zusatzbeträgen mit Wiederholung)
+* Betrag ändern: Es erlaubt den Betrag von mehreren Einträgen gleichzeitig zu ändern
 * Erneut ausführen: Zusatzbeitrag erneut ausführen (nur bei Zusatzbeträgen ohne Wiederholung)
 * Löschen: Damit kann ein Zusatzbetrag gelöscht werden
 * Mitglied anzeigen: Damit können die Daten des Mitglieds angezeigt werden
