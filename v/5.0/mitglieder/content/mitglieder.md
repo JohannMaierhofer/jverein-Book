@@ -51,11 +51,12 @@ Mit dem Button "Neu" lässt sich ein neues Mitglied anlegen. Siehe [Stammdaten](
 
 Mit dem Button "Import" lassen sich neue Mitglieder aus CSV Dateien importieren. Siehe [Mitglieder Import](../import.md)
 
-Mit dem Button "Export" lassen sich Mitglieder Auswertungen als CSV bzw. PDF Dateien exportieren. Folgende Reports sind verfügbar:
+Mit dem Button "Export" lassen sich Mitglieder Auswertungen als CSV bzw. PDF Dateien exportieren (siehe [Mitglieder Export](../export.md)). Folgende Reports sind verfügbar:
 * Adressbuch CSV
 * Adressliste PDF
 * Alterjubilare CSV
 * Alterjubilare PDF
+* Beleg Export
 * Jahrgangsstatistik CSV
 * Jahrgangsstatistik PDF
 * Mitgliederliste CSV

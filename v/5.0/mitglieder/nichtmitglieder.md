@@ -28,7 +28,14 @@ In der Liste rechte Maustaste und dann "Zu Mitglied umwandeln".
 
 <picture><img src="https://github.com/openjverein/jverein-Book/raw/master/assets/403_NichtMitgliedListeView.png" alt="" /></picture>
 
-Menü für Nicht-Mitglieder:
+Mit dem Button "Export" lassen sich Mitglieder Auswertungen als CSV bzw. PDF Dateien exportieren (siehe [Mitglieder Export](export.md)). Folgende Reports sind verfügbar:
+* Adressbuch CSV
+* Adressliste PDF
+* Beleg Export
+* Mitgliederliste CSV
+* Mitgliederliste PDF
+
+##  Menü für Nicht-Mitglieder:
 
 <picture><img src="https://github.com/openjverein/jverein-Book/raw/master/assets/403_NichtMitgliedListeMenu.png" alt="" /></picture>
 
