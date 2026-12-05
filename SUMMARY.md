@@ -916,6 +916,7 @@
       * [Dokumente](v/5.0/mitglieder/content/dokumente.md)
     * [Nicht-Mitglieder](v/5.0/mitglieder/nichtmitglieder.md)
     * [Mitglieder Import](v/5.0/mitglieder/import.md)
+    * [Mitglieder Export](v/5.0/mitglieder/export.md)
     * [Forderung](v/5.0/mitglieder/forderung.md)
     * [Gutschrift](v/5.0/mitglieder/gutschrift.md)
     * [Familienverband](v/5.0/mitglieder/familienbeitrag.md)
